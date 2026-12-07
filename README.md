@@ -3,13 +3,17 @@
 Lean 4 formalization accompanying the paper *The Conway–Norton Table from the Moonshine Module:
 Label Shape and Power Rule, Formally Verified from Cited Inputs* (in preparation)
 
-## A personal note
+# tldr
 
-This is the sequel to [Monster Assignment Rigidity](https://github.com/2alf/mar). That paper showed
-that the Monster's data force the Conway–Norton table once the label shape `n|h+W` and the power
-rule are granted, and it asked whether those two could be derived from the moonshine module V♮
-itself. This repository is the answer I could reach: yes, from an explicit list of published
-theorems about V♮, with every step in between checked by Lean.
+Paper I (Monster Assignment Rigidity) asked: if you only know the Monster's character table, is the Conway–Norton table forced? Answer: yes. Among all ways to give the 194 classes labels of the shape n|h+W, only one satisfies the power rule plus two simple conditions on the first coefficients a₁ and a₂.
+
+But there was a catch. Paper I assumed two things that came from the table itself:
+- that every label has the shape n|h+W;
+- that the power rule holds.
+So the open question was: can these two be derived from V♮, instead of read off the table?
+
+The answer in one sentence
+Yes: from an explicit list of published theorems about V♮, a Lean proof shows that the group of every class is the Conway–Norton group, with the right shape, and that the power rule holds.
 
 ## The result
 
