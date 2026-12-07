@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: >-
+  If you use or write about these notes or verification code, please credit the
+  authors named on the result and cite this source. For a specific result, please
+  link to its proof or verification record and cite the original paper. Please also
+  cite xladn0.com when covering Andrej Alfirevic's work. If author profiles would
+  help readers, link to https://github.com/2alf.
+title: "The Conway-Norton table from the moonshine module: Lean 4 formalization"
+type: software
+authors:
+  - family-names: Alfirevic
+    given-names: Andrej
+    website: "https://xladn0.com"
+repository-code: "https://github.com/2alf/cn-vnat"
+url: "https://github.com/2alf/cn-vnat"
+version: "1.0.0"
+date-released: "2026-12-03"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+abstract: >-
+  Lean 4 / Mathlib formalization deriving the label shape n|h+W and the power rule
+  of the Conway-Norton table of monstrous moonshine from the moonshine module.
+  For each class g of the Monster, the group G_g is defined from the McKay-Thompson
+  series T_g alone. From an explicit list of cited inputs (published theorems on
+  twisted modules, replicability and the genus-zero property, and consequences
+  argued on paper), stated as the fields of the structure Vnat.Model, Lean proves
+  that every G_g has Atkin-Lehner shape with the Conway-Norton label and type, and
+  that the labels obey the Conway-Norton power rule. The classification of
+  candidate groups by fixed points on Bruhat-Tits trees, the computation of their
+  poles and cusp widths, the exclusions of competing groups and the propagation
+  over the 194 classes are proved in Lean, with all finite computations checked
+  by the kernel. The inputs themselves are hypotheses, not checked by Lean.
+keywords:
+  - monstrous moonshine
+  - moonshine module
+  - Monster group
+  - Conway-Norton
+  - Hauptmodul
+  - genus zero
+  - twisted modules
+  - Bruhat-Tits tree
+  - Lean 4
+  - Mathlib
+  - formal verification
+references:
+  - type: software
+    title: "Monster Assignment Rigidity: Lean 4 formalization"
+    authors:
+      - family-names: Alfirevic
+        given-names: Andrej
+    url: "https://github.com/2alf/mar"
+preferred-citation:
+  type: article
+  title: "The Conway-Norton Table from the Moonshine Module: Label Shape and Power Rule, Formally Verified from Cited Inputs"
+  authors:
+    - family-names: Alfirevic
+      given-names: Andrej
+      website: "https://xladn0.com"
+  year: 2026
+  url: "https://github.com/2alf/cn-vnat"

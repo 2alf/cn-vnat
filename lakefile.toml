@@ -1,0 +1,23 @@
+name = "MonsterCN"
+version = "1.0.0"
+keywords = ["math"]
+# This package does not use the module system. Without this, Lake attaches a warning for every
+# Mathlib import to each module and copies it into the logs of all importers; the logs then double
+# with each level of imports (hundreds of MB) and Lake overflows its stack when writing them.
+allowNonModules = true
+defaultTargets = ["MonsterCN"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+# `MonsterCN.lean` imports everything the end-to-end file `VnatCN.lean` needs.
+[[lean_lib]]
+name = "MonsterCN"

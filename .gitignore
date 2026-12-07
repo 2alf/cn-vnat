@@ -1,0 +1,8 @@
+/.lake
+/verify_logs/
+__pycache__/
+*.pyc
+*.pkl
+/verify2/rigidity_output.txt
+# the paper is added later
+/paper/
