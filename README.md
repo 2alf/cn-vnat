@@ -2,7 +2,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24950893.svg)](https://doi.org/10.5281/zenodo.24950893)
 
 Lean 4 formalization accompanying the paper [*The Conway–Norton Table from the Moonshine Module:
-Label Shape and Power Rule, Formally Verified from Cited Inputs*](https://doi.org/10.5281/zenodo.24950893) (in preparation)
+Label Shape and Power Rule, Formally Verified from Cited Inputs*](https://doi.org/10.5281/zenodo.24950893)
 
 # tldr
 
